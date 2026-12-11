@@ -1,2 +1,2 @@
 # Hackathon
-Github account created for the hackathon purpose
+Contains all the resource files and guides
